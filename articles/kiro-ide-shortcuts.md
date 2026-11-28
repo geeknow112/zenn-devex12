@@ -159,4 +159,4 @@ Kiro IDEはVS Codeベースなので、VS Codeのショートカットがほぼ�
 
 本記事のようなKiro活用のノウハウをまとめたUdemyコースを公開しています。
 
-- [Kiro完全自動化マスター講座 〜開発を効率化する実践テクニック〜](https://www.udemy.com/course/kiro-ai10/)（¥4,800）
+- [Kiro完全自動化マスター講座 〜開発を効率化する実践テクニック〜](https://www.udemy.com/course/kiro-ai10/?couponCode=DF96D5A4EB9A27A214B2)（クーポン適用で¥1,500、2026年12月29日まで）
