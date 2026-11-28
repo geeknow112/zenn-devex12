@@ -389,4 +389,4 @@ Kiroを「完全オート」にするための設定は以下の3点です。
 
 本記事のようなKiro活用のノウハウをまとめたUdemyコースを公開しています。
 
-- [Kiro完全自動化マスター講座 〜開発を効率化する実践テクニック〜](https://www.udemy.com/course/kiro-ai10/?couponCode=DF96D5A4EB9A27A214B2)（クーポン適用で¥1,500、2026年12月29日まで）
+- [Kiro入門｜AIエージェント型IDEで学ぶAI駆動開発・自動化の実践講座](https://www.udemy.com/course/kiro-ai10/?couponCode=DF96D5A4EB9A27A214B2)（通常料金¥21,800、クーポン適用で¥1,500、2026年12月29日まで）
